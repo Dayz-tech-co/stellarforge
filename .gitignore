@@ -17,7 +17,6 @@ contracts/**/*.wasm
 benches/src/scrap-menu/
 
 # Editor and IDE files
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -31,8 +30,6 @@ benches/src/scrap-menu/
 *.code-workspace
 
 # Environment and secrets
-.env
-.env.local
 .env.*.local
 *.key
 *.pem
@@ -78,3 +75,8 @@ yarn.lock
 coverage/
 *.lcov
 tarpaulin-report.html
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
